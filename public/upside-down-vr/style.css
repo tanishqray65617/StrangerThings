@@ -1,0 +1,95 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   FONT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap');
+
+/* =========================
+   BACK TO HOME BUTTON
+========================= */
+.back-home-btn {
+  position: fixed;
+  top: 25px;
+  left: 30px;
+  z-index: 1000;
+
+  font-family: 'Silkscreen', cursive;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+
+  padding: 12px 18px;
+
+  color: #ffffff;
+  background: transparent;
+  border: 2px solid #ffffff;   /* WHITE BORDER */
+  border-radius: 0;            /* SQUARE BORDER */
+
+  text-decoration: none;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.back-home-btn:hover {
+  background-color: #ffffff;   /* WHITE BG */
+  color: #000000;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+  height: 100vh;
+  width: 100%;
+
+  background-image: url('images/will1.webp');
+  background-size: cover;
+  background-position: center;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* =========================
+   FIRE REVEAL EFFECT
+========================= */
+.fire-reveal {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+
+  background-image: url('images/v1.png');
+  background-size: cover;
+  background-position: 40% 7%;
+
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.55s ease;
+
+  --x: 50px;
+  --y: 50px;
+
+  mask-image:
+    radial-gradient(circle 400px at var(--x) var(--y),
+      rgba(255,255,255,1) 0%,
+      rgba(255,255,255,0.6) 40%,
+      transparent 70%);
+
+  -webkit-mask-image:
+    radial-gradient(circle 400px at var(--x) var(--y),
+      rgba(255,255,255,1) 0%,
+      rgba(255,255,255,0.6) 40%,
+      transparent 70%);
+}
+
+.fire-reveal.active {
+  opacity: 1;
+}
