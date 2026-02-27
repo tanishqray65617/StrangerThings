@@ -4,6 +4,8 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import SmoothScroll from "@/components/SmoothScroll";
 import Footer from "@/components/Footer";
+import MusicPlayer from "@/components/MusicPlayer";
+import { MusicProvider } from "@/context/MusicContext";
 
 const inter = Inter({ subsets: ["latin"] });
 const libreBaskerville = Libre_Baskerville({
@@ -32,13 +34,16 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${inter.className} ${libreBaskerville.variable} ${jost.variable}`}>
-        <SmoothScroll>
-          <Navbar />
-          {children}
-          <Footer />
-        </SmoothScroll>
-      </body>
+      <MusicProvider>
+        <body className={`${inter.className} ${libreBaskerville.variable} ${jost.variable}`}>
+          <SmoothScroll>
+            <Navbar />
+            {children}
+            <Footer />
+          </SmoothScroll>
+          <MusicPlayer />
+        </body>
+      </MusicProvider>
     </html>
   );
 }

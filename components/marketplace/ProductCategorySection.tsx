@@ -35,7 +35,7 @@ export default function ProductCategorySection({ title, products, columns = 4, i
                             whileHover={{ y: -5 }}
                         >
                             <div className="aspect-square bg-black rounded-md overflow-hidden mb-4 relative">
-                                <img src={p.image} alt={p.name} className="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-all duration-500" />
+                                <img src={p.image} alt={p.name} className="w-full h-full object-contain opacity-60 group-hover:opacity-100 transition-all duration-500" />
                                 <div className="absolute top-2 right-2 px-2 py-0.5 border border-white/20 rounded text-[8px] font-bold uppercase text-white/50 bg-black/40">
                                     {p.rarity}
                                 </div>

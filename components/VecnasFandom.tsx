@@ -34,7 +34,7 @@ export default function VecnasFandom() {
                     <p className="text-gray-400 text-xs tracking-wide max-w-xs opacity-0 group-hover:opacity-100 transition-opacity duration-500 mb-8">
                         Explore the stories and special abilities of the crew.
                     </p>
-                    <Link href="/fandom#crew">
+                    <Link href="/fandom#crew" target="_blank">
                         <motion.button
                             whileHover={{ backgroundColor: "#ffffff", color: "#000000", scale: 1.05 }}
                             whileTap={{ scale: 0.95 }}
@@ -63,7 +63,7 @@ export default function VecnasFandom() {
                     <p className="text-gray-400 text-xs tracking-wide max-w-xs opacity-0 group-hover:opacity-100 transition-opacity duration-500 mb-8">
                         Unravel the mysteries of the Upside Down.
                     </p>
-                    <Link href="/fandom#storyline">
+                    <Link href="/fandom#storyline" target="_blank">
                         <motion.button
                             whileHover={{ backgroundColor: "#ffffff", color: "#000000", scale: 1.05 }}
                             whileTap={{ scale: 0.95 }}

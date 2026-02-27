@@ -8,28 +8,28 @@ import LatestReleases from "@/components/marketplace/LatestReleases";
 import ProductCategorySection from "@/components/marketplace/ProductCategorySection";
 
 const skins = [
-    { id: "s1", name: "Steve (Scoops Ahoy)", price: 450, image: "https://images.unsplash.com/photo-1520004434532-668416a08753?q=80&w=1000&auto=format&fit=crop", rarity: "Epic" },
-    { id: "s2", name: "Nancy (Investigator)", price: 300, image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1000&auto=format&fit=crop", rarity: "Rare" },
-    { id: "s3", name: "Dustin (Camp Know Where)", price: 350, image: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=1000&auto=format&fit=crop", rarity: "Rare" },
-    { id: "s4", name: "Billy (Lifeguard)", price: 600, image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1000&auto=format&fit=crop", rarity: "Legendary" },
+    { id: "s1", name: "Steve (Scoops Ahoy)", price: 450, image: "/content-folder/coming-soon.jpeg", rarity: "Epic" },
+    { id: "s2", name: "Nancy (Investigator)", price: 300, image: "/content-folder/coming-soon.jpeg", rarity: "Rare" },
+    { id: "s3", name: "Dustin (Camp Know Where)", price: 350, image: "/content-folder/coming-soon.jpeg", rarity: "Rare" },
+    { id: "s4", name: "Billy (Lifeguard)", price: 600, image: "/content-folder/coming-soon.jpeg", rarity: "Legendary" },
 ];
 
 const weapons = [
-    { id: "w1", name: "Spiked Bat", price: 500, image: "https://images.unsplash.com/photo-1612810806563-4cb8265db55f?q=80&w=1000&auto=format&fit=crop", rarity: "Legendary" },
-    { id: "w2", name: "Slingshot (Pro)", price: 150, image: "https://images.unsplash.com/photo-1516331138075-f3ad1e8457cb?q=80&w=1000&auto=format&fit=crop", rarity: "Rare" },
-    { id: "w3", name: "Waffle Launcher", price: 800, image: "https://images.unsplash.com/photo-1558977528-426f6c52fa61?q=80&w=1000&auto=format&fit=crop", rarity: "Exotic" },
-    { id: "w4", name: "Police Revolver", price: 400, image: "https://images.unsplash.com/photo-1606509035543-0d8d9915c103?q=80&w=1000&auto=format&fit=crop", rarity: "Epic" },
-    { id: "w5", name: "Ax of Despair", price: 550, image: "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?q=80&w=1000&auto=format&fit=crop", rarity: "Legendary" },
-    { id: "w6", name: "Nail Bat", price: 450, image: "https://images.unsplash.com/photo-1612810806563-4cb8265db55f?q=80&w=1000&auto=format&fit=crop", rarity: "Epic" },
-    { id: "w7", name: "Combat Knife", price: 200, image: "https://images.unsplash.com/photo-1519750157634-b6d493a0f77c?q=80&w=1000&auto=format&fit=crop", rarity: "Common" },
-    { id: "w8", name: "Molotov Cocktails", price: 300, image: "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?q=80&w=1000&auto=format&fit=crop", rarity: "Rare" },
+    { id: "w1", name: "Spiked Bat", price: 500, image: "/content-folder/spiked-bat.jpeg", rarity: "Legendary" },
+    { id: "w2", name: "Slingshot (Pro)", price: 150, image: "/content-folder/slingshot.jpeg", rarity: "Rare" },
+    { id: "w3", name: "Waffle Launcher", price: 800, image: "/content-folder/coming-soon.jpeg", rarity: "Exotic" },
+    { id: "w4", name: "Police Revolver", price: 400, image: "/content-folder/revolver.jpeg", rarity: "Epic" },
+    { id: "w5", name: "Ax of Despair", price: 550, image: "/content-folder/coming-soon.jpeg", rarity: "Legendary" },
+    { id: "w6", name: "Nail Bat", price: 450, image: "/content-folder/coming-soon.jpeg", rarity: "Epic" },
+    { id: "w7", name: "Combat Knife", price: 200, image: "/content-folder/coming-soon.jpeg", rarity: "Common" },
+    { id: "w8", name: "Molotov Cocktails", price: 300, image: "/content-folder/coming-soon.jpeg", rarity: "Rare" },
 ];
 
 const characters = [
-    { id: "c1", name: "Eleven", price: 1200, image: "https://images.unsplash.com/photo-1599824419020-3b8c63afa652?q=80&w=1000&auto=format&fit=crop", rarity: "Legendary" },
-    { id: "c2", name: "Mike", price: 800, image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1000&auto=format&fit=crop", rarity: "Epic" },
-    { id: "c3", name: "Will", price: 800, image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1000&auto=format&fit=crop", rarity: "Epic" },
-    { id: "c4", name: "Lucas", price: 800, image: "https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?q=80&w=1000&auto=format&fit=crop", rarity: "Epic" },
+    { id: "c1", name: "Eleven", price: 1200, image: "/content-folder/eleven.png", rarity: "Legendary" },
+    { id: "c2", name: "Mike", price: 800, image: "/content-folder/mike.png", rarity: "Epic" },
+    { id: "c3", name: "Will", price: 800, image: "/content-folder/will.png", rarity: "Epic" },
+    { id: "c4", name: "Lucas", price: 800, image: "/content-folder/lucas.png", rarity: "Epic" },
 ];
 
 export default function MarketplacePage() {
@@ -71,11 +71,11 @@ export default function MarketplacePage() {
 
                             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 text-left">
                                 {[
-                                    { name: "Hellfire Club Tee", price: "$25", image: "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=1000&auto=format&fit=crop" },
-                                    { name: "Classic Cassette Player", price: "$45", image: "https://images.unsplash.com/photo-1594913785162-e6785b42defa?q=80&w=1000&auto=format&fit=crop" },
-                                    { name: "Surfer Boy Pizza Box", price: "$15", image: "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?q=80&w=1000&auto=format&fit=crop" },
-                                    { name: "Hawkins High Hoodie", price: "$40", image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=1000&auto=format&fit=crop" },
-                                    { name: "Starcourt Mall Tote", price: "$20", image: "https://images.unsplash.com/photo-1544816153-12ad5d713297?q=80&w=1000&auto=format&fit=crop" }
+                                    { name: "Hellfire Club Tee", price: "$25", image: "/content-folder/coming-soon.jpeg" },
+                                    { name: "Classic Cassette Player", price: "$45", image: "/content-folder/coming-soon.jpeg" },
+                                    { name: "Surfer Boy Pizza Box", price: "$15", image: "/content-folder/coming-soon.jpeg" },
+                                    { name: "Hawkins High Hoodie", price: "$40", image: "/content-folder/coming-soon.jpeg" },
+                                    { name: "Starcourt Mall Tote", price: "$20", image: "/content-folder/coming-soon.jpeg" }
                                 ].map((item) => (
                                     <motion.div
                                         key={item.name}

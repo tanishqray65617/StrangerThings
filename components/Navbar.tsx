@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
+import MusicToggle from "./MusicToggle";
 
 import { useLenis } from "lenis/react";
 
@@ -109,6 +110,11 @@ export default function Navbar() {
                         </Link>
                     </li>
                 ))}
+
+                {/* Music Toggle */}
+                <li className="flex items-center ml-2">
+                    <MusicToggle />
+                </li>
             </ul>
 
             {/* Right Container (Empty or potentially other tools) */}

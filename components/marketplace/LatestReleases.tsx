@@ -10,7 +10,7 @@ const latestItems = [
         price: 450,
         originalPrice: 900,
         discount: "50% OFF",
-        image: "https://images.unsplash.com/photo-1599824419020-3b8c63afa652?q=80&w=1000&auto=format&fit=crop",
+        image: "/content-folder/shadow-blade.jpeg",
         rarity: "Legendary"
     },
     {
@@ -20,7 +20,7 @@ const latestItems = [
         price: 250,
         originalPrice: 500,
         discount: "50% OFF",
-        image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1000&auto=format&fit=crop",
+        image: "/content-folder/coming-soon.jpeg",
         rarity: "Epic"
     },
     {
@@ -30,7 +30,7 @@ const latestItems = [
         price: 150,
         originalPrice: 300,
         discount: "50% OFF",
-        image: "https://images.unsplash.com/photo-1546776310-eef45dd6d63c?q=80&w=1000&auto=format&fit=crop",
+        image: "/content-folder/robot.jpeg",
         rarity: "Rare"
     }
 ];
@@ -67,7 +67,7 @@ export default function LatestReleases() {
                             viewport={{ once: true }}
                         >
                             <div className="aspect-[4/5] relative">
-                                <img src={item.image} alt={item.name} className="w-full h-full object-cover brightness-75 group-hover:scale-105 transition-transform duration-700" />
+                                <img src={item.image} alt={item.name} className="w-full h-full object-contain brightness-75 group-hover:scale-105 transition-transform duration-700" />
                                 <div className="absolute top-4 left-4 bg-red-600 text-white px-3 py-1 text-[10px] font-black uppercase tracking-widest">
                                     {item.discount}
                                 </div>

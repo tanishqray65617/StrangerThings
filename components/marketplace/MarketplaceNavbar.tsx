@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
+import MusicToggle from "../MusicToggle";
 
 const StoreDropdown = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -63,6 +64,8 @@ export default function MarketplaceNavbar() {
                 >
                     ← Back to Home
                 </Link>
+
+                <MusicToggle />
 
                 {/* Right Side: Nav Items */}
                 <div className="flex items-center gap-6 md:gap-10">
